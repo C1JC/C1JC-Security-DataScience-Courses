@@ -1,0 +1,2 @@
+# C1JC-Security-DataScience-Courses
+This repository hosts the regular course materials for the C1JC team's studies in Security + Data Science.
